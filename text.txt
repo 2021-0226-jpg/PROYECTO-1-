@@ -1,0 +1,7 @@
+index.html
+home.html
+mapa.html
+styles.css
+script.js
+logo.png
+README.md
